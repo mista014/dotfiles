@@ -1,0 +1,49 @@
+{
+  programs.cmus = {
+    enable = true;
+    extraConfig = ''
+      set follow=true
+      set resume=true
+      set mouse=true
+      set color_cmdline_bg=default
+      set color_cmdline_fg=default
+      set color_cmdline_attr=default
+      set color_error=lightred
+      set color_info=green
+      set color_separator=black
+      set color_statusline_bg=black
+      set color_statusline_fg=default
+      set color_statusline_attr=default
+      set color_statusline_progress_bg=blue
+      set color_statusline_progress_fg=black
+      set color_statusline_progress_attr=default
+      set color_titleline_bg=default
+      set color_titleline_fg=blue
+      set color_titleline_attr=bold
+      set color_win_bg=default
+      set color_win_cur=green
+      set color_win_cur_attr=bold
+      set color_win_cur_sel_bg=darkgray
+      set color_win_cur_sel_fg=green
+      set color_win_cur_sel_attr=bold
+      set color_win_dir=blue
+      set color_win_fg=default
+      set color_win_attr=default
+      set color_win_inactive_cur_sel_bg=black
+      set color_win_inactive_cur_sel_fg=green
+      set color_win_inactive_cur_sel_attr=default
+      set color_win_inactive_sel_bg=black
+      set color_win_inactive_sel_fg=default
+      set color_win_inactive_sel_attr=default
+      set color_win_sel_bg=darkgray
+      set color_win_sel_fg=default
+      set color_win_sel_attr=default
+      set color_win_title_bg=black
+      set color_win_title_fg=blue
+      set color_win_title_attr=bold
+      set color_trackwin_album_bg=default
+      set color_trackwin_album_fg=magenta
+      set color_trackwin_album_attr=bold
+    '';
+  };
+}

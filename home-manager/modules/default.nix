@@ -1,0 +1,24 @@
+{
+  imports = [
+    ./btop.nix
+    ./cava.nix
+    ./cmus.nix
+    ./eza.nix
+    ./firefox.nix
+    ./foot.nix
+    ./fuzzel.nix
+    ./fzf.nix
+    ./git.nix
+    ./helix.nix
+    ./imv.nix
+    ./mako.nix
+    ./mpv.nix
+    ./nh.nix
+    ./sway.nix
+    ./theming.nix
+    ./waybar.nix
+    ./yazi.nix
+    ./zathura.nix
+    ./zsh.nix
+  ];
+}
