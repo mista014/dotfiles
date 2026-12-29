@@ -40,9 +40,6 @@
           normal = "block";
           select = "underline";
         };
-        auto-save = {
-          focus-lost = true;
-        };
         indent-guides = {
           render = true;
           character = "│";
