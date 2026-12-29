@@ -32,6 +32,10 @@
           repeat_delay = "200";
           repeat_rate = "35";
         };
+        "type:pointer" = {
+          accel_profile = "flat";
+          pointer_accel = "0";
+        };
       };
       keybindings = {
         "${modifier}+Return" = "exec ${terminal}";
@@ -88,17 +92,17 @@
         "${modifier}+Shift+minus" = "move scratchpad";
         "${modifier}+minus" = "scratchpad show";
         "${modifier}+r" = "mode resize";
-        "XF86AudioMute" = "exec wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle";
-        "XF86AudioLowerVolume" = "exec wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-";
-        "XF86AudioRaiseVolume" = "exec wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+ -l 1.0";
-        "XF86AudioMicMute" = "exec wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle";
-        "XF86AudioPlay" = "exec playerctl play-pause";
-        "XF86AudioPause" = "exec playerctl play-pause";
-        "XF86AudioPrev" = "exec playerctl previous";
-        "XF86AudioNext" = "exec playerctl next";
-        "XF86AudioStop" = "exec playerctl stop";
-        "XF86MonBrightnessDown" = "exec brightnessctl set 5%-";
-        "XF86MonBrightnessUp" = "exec brightnessctl set 5%+";
+        "--locked XF86AudioMute" = "exec wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle";
+        "--locked XF86AudioLowerVolume" = "exec wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-";
+        "--locked XF86AudioRaiseVolume" = "exec wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+ -l 1.0";
+        "--locked XF86AudioMicMute" = "exec wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle";
+        "--locked XF86AudioPlay" = "exec playerctl play-pause";
+        "--locked XF86AudioPause" = "exec playerctl play-pause";
+        "--locked XF86AudioPrev" = "exec playerctl previous";
+        "--locked XF86AudioNext" = "exec playerctl next";
+        "--locked XF86AudioStop" = "exec playerctl stop";
+        "--locked XF86MonBrightnessDown" = "exec brightnessctl set 5%-";
+        "--locked XF86MonBrightnessUp" = "exec brightnessctl set 5%+";
         "Print" = "exec grim && notify-send Screenshot Saved";
         "Shift+Print" = "exec grim -g \"$(slurp -d)\" && notify-send Screenshot Saved";
         "Alt+Print" = "exec grim -g \"$(slurp -d)\" - | wl-copy && notify-send Screenshot Copied";
