@@ -1,5 +1,3 @@
-{ pkgs, ... }:
-
 {
   programs.yazi = {
     enable = true;
@@ -57,12 +55,6 @@
           open = "█";
           close = "█";
         };
-      };
-    };
-    plugins = {
-      full-border = {
-        setup = true;
-        package = pkgs.yaziPlugins.full-border;
       };
     };
   };
