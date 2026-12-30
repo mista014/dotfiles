@@ -7,11 +7,10 @@
     telegram-desktop
     qbittorrent
     nicotine-plus
-    pineconemc
-    steam-run-free
 
     # CLI
     android-tools
+    imagemagick
     brightnessctl
     wl-clipboard
     grim
@@ -19,6 +18,7 @@
     libnotify
     wiremix
     ncdu
+    steam-run-free
 
     # Fonts
     roboto
