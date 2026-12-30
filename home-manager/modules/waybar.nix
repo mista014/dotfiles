@@ -5,7 +5,7 @@
       mainBar = {
         layer = "top";
         position = "top";
-        height = 30;
+        height = 28;
         modules-left = [
           "custom/launcher"
           "sway/workspaces"
@@ -23,9 +23,6 @@
           "sway/language"
           "tray"
         ];
-        margin-top = 6;
-        margin-left = 6;
-        margin-right = 6;
         spacing = 18;
         fixed-center = true;
         "custom/launcher" = {
