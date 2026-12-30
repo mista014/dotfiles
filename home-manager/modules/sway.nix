@@ -15,7 +15,7 @@
       defaultWorkspace = "workspace number 1";
       output = {
         "*" = {
-          bg = "${../wallpaper.png} fill";
+          bg = "${../wallpaper.jpg} fill";
         };
       };
       input = {
