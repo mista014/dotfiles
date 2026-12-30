@@ -7,6 +7,8 @@
     telegram-desktop
     qbittorrent
     nicotine-plus
+    pineconemc
+    steam-run-free
 
     # CLI
     android-tools
