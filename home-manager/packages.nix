@@ -11,6 +11,7 @@
     # CLI
     android-tools
     imagemagick
+    fastfetch
     brightnessctl
     wl-clipboard
     grim
