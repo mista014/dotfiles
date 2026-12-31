@@ -1,3 +1,5 @@
+{ pkgs, ... }:
+
 {
   programs.yazi = {
     enable = true;
@@ -55,6 +57,33 @@
           open = "█";
           close = "█";
         };
+      };
+    };
+    keymap = {
+      mgr = {
+        prepend_keymap = [
+          {
+            on = "M";
+            run = "plugin mount";
+            desc = "Mount disks";
+          }
+          {
+            on = [
+              "g"
+              "i"
+            ];
+            run = "plugin lazygit";
+            desc = "Open lazygit";
+          }
+        ];
+      };
+    };
+    plugins = {
+      mount = {
+        package = pkgs.yaziPlugins.mount;
+      };
+      lazygit = {
+        package = pkgs.yaziPlugins.lazygit;
       };
     };
   };
