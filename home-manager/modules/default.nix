@@ -11,6 +11,7 @@
     ./git.nix
     ./helix.nix
     ./imv.nix
+    ./lazygit.nix
     ./mako.nix
     ./mpv.nix
     ./nh.nix
