@@ -50,7 +50,7 @@
           max-wrap = 25;
         };
         inline-diagnostics = {
-          cursor-line = "hint";
+          cursor-line = "warning";
         };
       };
     };
