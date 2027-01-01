@@ -4,7 +4,6 @@
   boot = {
     kernelPackages = pkgs.linuxPackages_zen;
     loader = {
-      efi.canTouchEfiVariables = true;
       limine = {
         enable = true;
         maxGenerations = 5;
@@ -12,12 +11,23 @@
           wallpapers = [ ];
         };
       };
+      efi.canTouchEfiVariables = true;
     };
-  };
-  console = {
-    earlySetup = true;
-    font = "ter-v16b";
-    packages = [ pkgs.terminus_font ];
-    keyMap = "us";
+    initrd = {
+      availableKernelModules = [
+        "xhci_pci"
+        "ahci"
+        "ohci_pci"
+        "ehci_pci"
+        "usb_storage"
+        "sd_mod"
+        "sr_mod"
+        "rtsx_pci_sdmmc"
+      ];
+      kernelModules = [ ];
+    };
+    kernelModules = [ ];
+    extraModulePackages = [ ];
+    kernelParams = [ "amdgpu.dc=0" ];
   };
 }

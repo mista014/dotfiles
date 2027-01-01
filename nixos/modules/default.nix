@@ -2,12 +2,16 @@
   imports = [
     ./audio.nix
     ./boot.nix
-    ./desktop.nix
+    ./console.nix
+    ./graphics.nix
     ./greetd.nix
     ./locales.nix
     ./network.nix
     ./nix.nix
     ./portal.nix
+    ./programs.nix
+    ./security.nix
+    ./services.nix
     ./timezone.nix
     ./user.nix
     ./zram.nix
