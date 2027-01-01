@@ -7,6 +7,8 @@
     telegram-desktop
     qbittorrent
     nicotine-plus
+    localsend
+    vesktop
 
     # CLI
     android-tools
