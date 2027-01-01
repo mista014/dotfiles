@@ -13,6 +13,7 @@
       terminal = "foot";
       menu = "fuzzel";
       defaultWorkspace = "workspace number 1";
+      bindkeysToCode = true;
       output = {
         "*" = {
           bg = "${../wallpaper.jpg} fill";
