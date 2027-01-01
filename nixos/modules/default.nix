@@ -9,7 +9,6 @@
     ./network.nix
     ./nix.nix
     ./portal.nix
-    ./programs.nix
     ./security.nix
     ./services.nix
     ./timezone.nix
