@@ -1,5 +1,13 @@
 { pkgs, ... }:
 
+let
+  yazi-flavors = pkgs.fetchFromGitHub {
+    owner = "yazi-rs";
+    repo = "flavors";
+    rev = "main";
+    hash = "sha256-9DePBspU+Kj/7zmPYXOQ1VmkuDp+uRsMbYExO/9Isio=";
+  };
+in
 {
   programs.yazi = {
     enable = true;
@@ -8,30 +16,14 @@
       mgr = {
         show_hidden = true;
       };
-      opener = {
-        play = [
-          {
-            run = "mpv %s";
-            orphan = true;
-            for = "unix";
-          }
-        ];
-        edit = [
-          {
-            run = "$EDITOR %s";
-            block = true;
-            for = "unix";
-          }
-        ];
-        open = [
-          {
-            run = "xdg-open %s1";
-            desc = "open";
-          }
-        ];
-      };
+    };
+    flavors = {
+      catppuccin-mocha = "${yazi-flavors}/catppuccin-mocha.yazi";
     };
     theme = {
+      flavor = {
+        dark = "catppuccin-mocha";
+      };
       indicator = {
         padding = {
           open = "█";
@@ -57,33 +49,6 @@
           open = "█";
           close = "█";
         };
-      };
-    };
-    keymap = {
-      mgr = {
-        prepend_keymap = [
-          {
-            on = "M";
-            run = "plugin mount";
-            desc = "Mount disks";
-          }
-          {
-            on = [
-              "g"
-              "i"
-            ];
-            run = "plugin lazygit";
-            desc = "Open lazygit";
-          }
-        ];
-      };
-    };
-    plugins = {
-      mount = {
-        package = pkgs.yaziPlugins.mount;
-      };
-      lazygit = {
-        package = pkgs.yaziPlugins.lazygit;
       };
     };
   };
