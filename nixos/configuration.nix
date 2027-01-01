@@ -1,7 +1,7 @@
 {
   imports = [
     ./modules
-    ./hardware.nix
+    ./hardware-configuration.nix
   ];
 
   system.stateVersion = "26.11";
