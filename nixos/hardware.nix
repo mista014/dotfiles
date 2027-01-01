@@ -23,6 +23,7 @@
   boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ ];
   boot.extraModulePackages = [ ];
+  boot.kernelParams = [ "amdgpu.dc=0" ];
 
   fileSystems."/" = {
     device = "/dev/disk/by-label/nixos";
