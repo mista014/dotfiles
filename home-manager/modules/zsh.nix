@@ -16,12 +16,6 @@
       ignoreSpace = true;
       share = true;
     };
-    setOptions = [
-      "CORRECT"
-    ];
-    shellAliases = {
-      h = "hx";
-    };
     initContent = ''
       PROMPT="%F{green}%n%f@%F{green}%m%f %F{blue}%~%f %(?..%F{red}%?%f )%# "
       zstyle ':completion:*' menu select
