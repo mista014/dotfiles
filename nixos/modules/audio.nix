@@ -20,6 +20,7 @@ in
     enable = true;
     pulse.enable = true;
     alsa.enable = true;
+    alsa.support32Bit = true;
     extraConfig.pipewire = {
       "99-parametric-eq" = {
         "context.modules" = [
