@@ -27,8 +27,11 @@ My personal NixOS + Home Manager flake with Sway in Catppuccin Mocha colorscheme
 
 ```
 .
-├── home                # home-manager directory
-│   ├── modules         # home-manager modules subdirectory
+├── assets
+│   ├── screenshot1.png
+│   └── screenshot2.png
+├── home
+│   ├── modules
 │   │   ├── btop.nix
 │   │   ├── cava.nix
 │   │   ├── cmus.nix
@@ -54,8 +57,8 @@ My personal NixOS + Home Manager flake with Sway in Catppuccin Mocha colorscheme
 │   ├── home.nix
 │   ├── packages.nix
 │   └── wallpaper.jpg
-├── system               # System directory
-│   ├── modules          # System modules subdirectory
+├── system
+│   ├── modules
 │   │   ├── audio.nix
 │   │   ├── boot.nix
 │   │   ├── console.nix
@@ -82,24 +85,28 @@ My personal NixOS + Home Manager flake with Sway in Catppuccin Mocha colorscheme
 
 ## Installation
 
-Follow this steps to install:
+Follow these steps to install:
 1. **Install NixOS**: Check the official guide for this.
-2. **Clone this repository**:
+2. **Install temprorarily git**:
+```
+nix-shell -p git
+```
+3. **Clone this repository**:
 ```
 git clone https://github.com/mista014/dotfiles.git ~/nixos
 ```
-3. **Specify your username**: edit username in `flake.nix`, `system/modules/user.nix` and `home/home.nix`.
-4. **Put your `hardware-configuration.nix`** in:
+4. **Specify your username**: edit username in `flake.nix`, `system/modules/user.nix` and `home/home.nix`.
+5. **Put your `hardware-configuration.nix`** in:
 ```
 sudo cp /etc/nixos/hardware-configuration.nix ~/nixos/system/
 ```
-5. **Rebuild**:
+6. **Rebuild**:
 ```
 cd ~/nixos
 git add .
 sudo nixos-rebuild switch --flake .#nixos
 ```
-Than reboot and enjoy your new system!
+Then reboot and enjoy your new system!
 
 ## Updating
 
