@@ -1,3 +1,5 @@
+{ username, ... }:
+
 {
   imports = [
     ./modules
@@ -5,8 +7,7 @@
   ];
 
   home = {
-    username = "mista";
-    homeDirectory = "/home/mista";
+    homeDirectory = "/home/${username}";
     sessionVariables = {
       EDITOR = "hx";
       TERMINAL = "foot";

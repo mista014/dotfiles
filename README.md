@@ -95,7 +95,7 @@ nix-shell -p git
 ```
 git clone https://github.com/mista014/dotfiles.git ~/nixos
 ```
-4. **Specify your username**: edit username in `flake.nix`, `system/modules/user.nix` and `home/home.nix`.
+4. **Specify your username**: replace `mista` with your username in `flake.nix`.
 5. **Put your `hardware-configuration.nix`** in:
 ```
 sudo cp /etc/nixos/hardware-configuration.nix ~/nixos/system/

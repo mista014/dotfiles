@@ -16,10 +16,14 @@
       home-manager,
       ...
     }:
+    let
+      username = "mista";
+      system = "x86_64-linux";
+    in
     {
       nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
-        system = "x86_64-linux";
-        specialArgs = { inherit inputs; };
+        system = "${system}";
+        specialArgs = { inherit inputs username; };
         modules = [
           ./system/configuration.nix
           home-manager.nixosModules.home-manager
@@ -27,8 +31,8 @@
             home-manager = {
               useGlobalPkgs = true;
               useUserPackages = true;
-              users.mista = import ./home/home.nix;
-              extraSpecialArgs = { inherit inputs; };
+              users.${username} = import ./home/home.nix;
+              extraSpecialArgs = { inherit inputs username; };
               backupFileExtension = "backup";
             };
           }
