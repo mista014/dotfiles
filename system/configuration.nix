@@ -1,8 +1,10 @@
+{ state, ... }:
+
 {
   imports = [
     ./modules
     ./hardware-configuration.nix
   ];
 
-  system.stateVersion = "26.11";
+  system.stateVersion = state;
 }

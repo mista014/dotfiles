@@ -1,7 +1,7 @@
-{ username, ... }:
+{ user, ... }:
 
 {
-  users.users.${username} = {
+  users.users.${user} = {
     isNormalUser = true;
     extraGroups = [
       "wheel"

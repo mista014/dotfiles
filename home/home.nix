@@ -1,4 +1,4 @@
-{ username, ... }:
+{ user, state, ... }:
 
 {
   imports = [
@@ -7,7 +7,7 @@
   ];
 
   home = {
-    homeDirectory = "/home/${username}";
+    homeDirectory = "/home/${user}";
     sessionVariables = {
       EDITOR = "hx";
       TERMINAL = "foot";
@@ -37,5 +37,5 @@
     };
   };
 
-  home.stateVersion = "26.11";
+  home.stateVersion = state;
 }
