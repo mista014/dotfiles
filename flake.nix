@@ -23,7 +23,7 @@
     in
     {
       nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
-        system = "${system}";
+        system = system;
         specialArgs = { inherit inputs user state; };
         modules = [
           ./system/configuration.nix
