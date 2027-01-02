@@ -3,7 +3,7 @@
     enable = true;
     priority = 100;
     memoryPercent = 100;
-    algorithm = "zstd";
+    algorithm = "lz4";
   };
   boot.kernel.sysctl = {
     "vm.swappiness" = 180;
