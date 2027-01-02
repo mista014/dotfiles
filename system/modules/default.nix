@@ -4,7 +4,6 @@
     ./boot.nix
     ./console.nix
     ./dconf.nix
-    ./filesystems.nix
     ./graphics.nix
     ./greetd.nix
     ./locales.nix
