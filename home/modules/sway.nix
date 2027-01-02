@@ -133,7 +133,7 @@
         commands = [
           {
             criteria = {
-              app_id = ".*";
+              shell = ".*";
             };
             command = "inhibit_idle fullscreen";
           }
