@@ -2,7 +2,6 @@
 
 My personal NixOS + Home Manager flake with Sway in Catppuccin Mocha colorscheme.
 
----
 ## What's inside
 
 | Role         | Program      |
@@ -20,12 +19,10 @@ My personal NixOS + Home Manager flake with Sway in Catppuccin Mocha colorscheme
 | Boot         | limine       |
 | Kernel       | linux-zen    |
 
----
 ## Screenshots
 <img src="assets/screenshot1.png" alt="screenshot1">
 <img src="assets/screenshot2.png" alt="screenshot2">
 
----
 ## Flake layout
 
 ```
@@ -83,7 +80,6 @@ My personal NixOS + Home Manager flake with Sway in Catppuccin Mocha colorscheme
 └── README.md
 ```
 
----
 ## Installation
 
 Follow this steps to install:
@@ -105,7 +101,6 @@ sudo nixos-rebuild switch --flake .#nixos
 ```
 Than reboot and enjoy your new system!
 
----
 ## Updating
 
 ```
@@ -113,7 +108,6 @@ nh os switch          # apply changes
 nh os switch --update # update flake inputs and apply
 ```
 
----
 ## License
 
 [GPL-3.0](LICENSE)
