@@ -21,13 +21,13 @@
         system = "x86_64-linux";
         specialArgs = { inherit inputs; };
         modules = [
-          ./nixos/configuration.nix
+          ./system/configuration.nix
           home-manager.nixosModules.home-manager
           {
             home-manager = {
               useGlobalPkgs = true;
               useUserPackages = true;
-              users.mista = import ./home-manager/home.nix;
+              users.mista = import ./home/home.nix;
               extraSpecialArgs = { inherit inputs; };
               backupFileExtension = "backup";
             };
