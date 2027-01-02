@@ -87,7 +87,7 @@ My personal NixOS + Home Manager flake with Sway in Catppuccin Mocha colorscheme
 
 Follow these steps to install:
 1. **Install NixOS**: Check the official guide for this.
-2. **Install temprorarily git**:
+2. **Install git**:
 ```
 nix-shell -p git
 ```
