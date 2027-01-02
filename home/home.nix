@@ -7,7 +7,9 @@
   ];
 
   home = {
+    username = user;
     homeDirectory = "/home/${user}";
+    stateVersion = state;
     sessionVariables = {
       EDITOR = "hx";
       TERMINAL = "foot";
@@ -36,6 +38,4 @@
       };
     };
   };
-
-  home.stateVersion = state;
 }
